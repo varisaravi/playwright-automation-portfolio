@@ -67,3 +67,56 @@ Automate_Learning/
 ├── .gitignore
 └── README.md
 ```
+
+## Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/varisaravi/playwright-automation-portfolio.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd playwright-automation-portfolio
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Install Playwright browsers
+
+```bash
+npx playwright install
+```
+
+## Running Tests
+
+### Run all tests
+
+```bash
+npx playwright test
+```
+
+### Run tests on a specific browser
+
+```bash
+npx playwright test --project=chromium
+npx playwright test --project=firefox
+npx playwright test --project=webkit
+```
+
+### Run a specific test file
+
+```bash
+npx playwright test tests/day26.spec.js
+```
+
+### Open HTML test report
+
+```bash
+npx playwright show-report
